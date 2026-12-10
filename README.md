@@ -8,18 +8,29 @@ I believe most modern software is absurdly overengineered. If an application nee
 
 ### 🛠️ The Workbench (Things You Can Actually Click)
 
+* **[localmind-litertllm](https://github.com/milkboyinchina/localmind-litertllm)** — *my fork of [abdulmominsakib/localmind](https://github.com/abdulmominsakib/localmind), with my commits merged upstream*
+  A beautiful, fast, privacy-respecting Android/iOS LLM app: run GGUF and LiteRT models fully offline on-device, or connect to Ollama, LM Studio, and any OpenAI-compatible server (with MCP tool support). No middleware, no tracking, no hidden subscriptions — just you and your models.
+  My merged contributions: let users import their own LiteRT (`.litertlm`) models and cleaned up on-device model management in [#127](https://github.com/abdulmominsakib/localmind/pull/127), plus Hugging Face-style sorting in model search in [#173](https://github.com/abdulmominsakib/localmind/pull/173).
+  *This replaces my shelved ANAIS experiment — same idea (a phone as a private AI node), but built on a real Flutter app instead of a from-scratch C++ daemon.*
+
+* **[Milkys-Sound-Booster-EQ](https://github.com/milkboyinchina/Milkys-Sound-Booster-EQ)**  
+  A native Android audio app in Kotlin (on [Google Play](https://play.google.com/store/apps/details?id=com.milkys.soundbooster)): amplify system audio up to 200%, a 5-band graphic equalizer with presets, floating quick-control bubble and Quick Settings tile, safety-capped so you don't blow your speakers. 13 locales, because stock phone audio isn't loud enough in any language.
+
 * **[grav-ai-chatbot](https://github.com/milkboyinchina/grav-ai-chatbot)**  
-  An AI chatbot plugin for Grav CMS with local RAG, SQLite vector search, and leetspeak/jailbreak defenses.  
+  A production-grade AI chatbot plugin for Grav CMS with local SQLite RAG vector search, multi-provider LLM failover, and multi-layer prompt-injection guardrails.  
   *Yes, the live demo on [milkboy.my.id](https://www.milkboy.my.id) is powered by a janky Intel Celeron N4100 mini-PC* running quantized Qwen via a private NetBird tunnel. At ~3.6 tokens/sec it’s not breaking speed records, but tight context trimming keeps it snappy in real time. (Don't judge me, I'm not made of money).
 
-* **[api-indonesia.com](https://api-indonesia.com)**  
-  A clean, fast directory and documentation portal for public Indonesian APIs. Built on flat-file Grav CMS so pages load instantly without database connection pools crashing under traffic spikes.
+* **[microvnc-relay](https://github.com/milkboyinchina/microvnc-relay)**  
+  A sub-35MB VNC relay gateway in Go for Raspberry Pi, Orange Pi, and other low-RAM Linux boxes: zero disk caching, real-time bandwidth meters, two-hop latency tracking, and NetBird mesh support. Built for the machines that actually sit in wiring closets, not the ones in a datacenter brochure.
+
+* **[agents-boilerplate](https://github.com/milkboyinchina/agents-boilerplate)**  
+  Reusable, model-agnostic agent tooling for AI coding assistants: question, handoff, traffic-light, and tier-routing protocols you can drop into any workspace. For when you're CTO-ing a team of AIs instead of fighting them one prompt at a time.
 
 * **[docker-lamp-grav](https://github.com/milkboyinchina/docker-lamp-grav)**  
   My personal Docker LAMP environment. No bloated layers: just Apache, PHP 8.3/8.4, MariaDB, and automated bash backup scripts that do their job and get out of the way.
 
-* **[Milkys-Sound-Booster-EQ](https://github.com/milkboyinchina/Milkys-Sound-Booster-EQ)**  
-  A native Android equalizer written in Kotlin when stock phone audio just wasn't loud enough.
+* **[api-indonesia.com](https://api-indonesia.com)**  
+  A clean, fast directory and documentation portal for public Indonesian APIs. Built on flat-file Grav CMS so pages load instantly without database connection pools crashing under traffic spikes.
 
 ---
 
@@ -44,14 +55,10 @@ Most of my heaviest work isn't public on GitHub because it runs behind private c
 
 ### 🚧 Currently in the Works
 
-* **ANAIS (Android Node AI Server)**  
-  Turning Android phones into offline, on-device AI servers:
-  * **Dual-Process Architecture:** Kotlin & Jetpack Compose UI isolated from a native `:server` daemon via AIDL, preventing C++ crashes from killing the app.
-  * **C++20 NDK Engine:** Custom `IAIEngine` facade wrapping `llama.cpp` with dynamic SoC hardware acceleration.
-  * **Dynamic Memory Governor:** Real-time profiling against Android's `lmkd` kill lines to safely load 4B to 14B models without kernel panics.
-  * **Network Compatibility:** Serves an OpenAI-compatible REST API (`/v1/chat/completions`) and Ollama emulation over local WiFi and NetBird mesh.
+* **[shifter-680m](https://github.com/milkboyinchina/shifter-680m)** — *experimental, my fork of [busterwood/shifter-780m](https://github.com/busterwood/shifter-780m)*
+  Trying to do something the easy way says you shouldn't: run 35B-class MoE models (Qwen3.6-35B-A3B) fast on an AMD APU with a Radeon 680M iGPU, pure Vulkan, zero ROCm/CUDA. RDNA2 doesn't have the 780M's cooperative-matrix toys, so this is shader-level porting, WMMA gating, and fallbacks — the upstream 780M benchmark numbers are theirs, mine are still being chased.
 
 ---
 
 ### Stack I Actually Trust
-`Linux` · `NetBird` · `Docker` · `Bash` · `PHP / Grav CMS` · `Python / Django` · `PostgreSQL` · `Ollama` · `Kotlin`
+`Linux` · `NetBird` · `Docker` · `Bash` · `Go` · `PHP / Grav CMS` · `Python / Django` · `PostgreSQL` · `SQLite` · `Ollama` · `Kotlin` · `Flutter` · `Vulkan`
