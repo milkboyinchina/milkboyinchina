@@ -1,5 +1,10 @@
 # Hey, I'm Milkboy ☕
 
+**Linux Infrastructure & AI Engineer** — backend services, zero-trust networking, and on-device LLM inference on modest hardware.
+
+📍 Indonesia · 🌍 Remote worldwide · 💼 Open to freelance / contract / full-time  
+📫 [webmaster@milkboy.my.id](mailto:webmaster@milkboy.my.id) · 🌐 [milkboy.my.id](https://www.milkboy.my.id) · 🐙 [github.com/milkboyinchina](https://github.com/milkboyinchina)
+
 I build practical systems that run fast, cost almost nothing to host, and don't fall over when the internet blinks.
 
 I believe most modern software is absurdly overengineered. If an application needs 16GB of RAM and four cloud microservices just to serve text, the architecture is broken. I'd rather squeeze 110% performance out of modest hardware than burn money on cloud bills.
