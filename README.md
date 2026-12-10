@@ -1,6 +1,6 @@
 # Hey, I'm Milkboy ☕
 
-**Linux Infrastructure & AI Engineer** — backend services, zero-trust networking, and on-device LLM inference on modest hardware.
+**Linux Infrastructure & AI Engineer.** Backend services, zero trust networking, and running LLMs locally on hardware that has no business doing that.
 
 📍 Indonesia · 🌍 Remote worldwide · 💼 Open to freelance / contract / full-time  
 📫 [webmaster@milkboy.my.id](mailto:webmaster@milkboy.my.id) · 🌐 [milkboy.my.id](https://www.milkboy.my.id) · 🐙 [github.com/milkboyinchina](https://github.com/milkboyinchina)
@@ -13,10 +13,10 @@ I believe most modern software is absurdly overengineered. If an application nee
 
 ### 🛠️ The Workbench (Things You Can Actually Click)
 
-* **[localmind-litertllm](https://github.com/milkboyinchina/localmind-litertllm)** — *my fork of [abdulmominsakib/localmind](https://github.com/abdulmominsakib/localmind), with my commits merged upstream*
-  A beautiful, fast, privacy-respecting Android/iOS LLM app: run GGUF and LiteRT models fully offline on-device, or connect to Ollama, LM Studio, and any OpenAI-compatible server (with MCP tool support). No middleware, no tracking, no hidden subscriptions — just you and your models.
-  My merged contributions: let users import their own LiteRT (`.litertlm`) models and cleaned up on-device model management in [#127](https://github.com/abdulmominsakib/localmind/pull/127), plus Hugging Face-style sorting in model search in [#173](https://github.com/abdulmominsakib/localmind/pull/173).
-  *This replaces my shelved ANAIS experiment — same idea (a phone as a private AI node), but built on a real Flutter app instead of a from-scratch C++ daemon.*
+* **[localmind-litertllm](https://github.com/milkboyinchina/localmind-litertllm)** *(my fork of [abdulmominsakib/localmind](https://github.com/abdulmominsakib/localmind), commits merged upstream)*
+  An Android/iOS LLM chat app. Runs GGUF and LiteRT models offline on the phone itself, or talks to Ollama, LM Studio, and basically any OpenAI compatible server. MCP tools included too. No tracking, no subscription nonsense.
+  Stuff I merged upstream: importing your own LiteRT (`.litertlm`) models and a cleanup of on-device model management in [#127](https://github.com/abdulmominsakib/localmind/pull/127), plus Hugging Face style sorting in model search in [#173](https://github.com/abdulmominsakib/localmind/pull/173).
+  *This is where my old ANAIS experiment ended up. ANAIS is shelved. LocalMind does the same job (phone as a private AI node) without me writing a whole C++ daemon from scratch.*
 
 * **[Milkys-Sound-Booster-EQ](https://github.com/milkboyinchina/Milkys-Sound-Booster-EQ)**  
   A native Android audio app in Kotlin (on [Google Play](https://play.google.com/store/apps/details?id=com.milkys.soundbooster)): amplify system audio up to 200%, a 5-band graphic equalizer with presets, floating quick-control bubble and Quick Settings tile, safety-capped so you don't blow your speakers. 13 locales, because stock phone audio isn't loud enough in any language.
@@ -26,7 +26,7 @@ I believe most modern software is absurdly overengineered. If an application nee
   *Yes, the live demo on [milkboy.my.id](https://www.milkboy.my.id) is powered by a janky Intel Celeron N4100 mini-PC* running quantized Qwen via a private NetBird tunnel. At ~3.6 tokens/sec it’s not breaking speed records, but tight context trimming keeps it snappy in real time. (Don't judge me, I'm not made of money).
 
 * **[microvnc-relay](https://github.com/milkboyinchina/microvnc-relay)**  
-  A sub-35MB VNC relay gateway in Go for Raspberry Pi, Orange Pi, and other low-RAM Linux boxes: zero disk caching, real-time bandwidth meters, two-hop latency tracking, and NetBird mesh support. Built for the machines that actually sit in wiring closets, not the ones in a datacenter brochure.
+  A sub-35MB VNC relay gateway in Go for Raspberry Pi, Orange Pi, and other low-RAM Linux boxes. Zero disk caching, live bandwidth meters, two-hop latency tracking, NetBird mesh support. Made for the little boxes sitting in wiring closets.
 
 * **[agents-boilerplate](https://github.com/milkboyinchina/agents-boilerplate)**  
   Reusable, model-agnostic agent tooling for AI coding assistants: question, handoff, traffic-light, and tier-routing protocols you can drop into any workspace. For when you're CTO-ing a team of AIs instead of fighting them one prompt at a time.
@@ -60,8 +60,8 @@ Most of my heaviest work isn't public on GitHub because it runs behind private c
 
 ### 🚧 Currently in the Works
 
-* **[shifter-680m](https://github.com/milkboyinchina/shifter-680m)** — *experimental, my fork of [busterwood/shifter-780m](https://github.com/busterwood/shifter-780m)*
-  Trying to do something the easy way says you shouldn't: run 35B-class MoE models (Qwen3.6-35B-A3B) fast on an AMD APU with a Radeon 680M iGPU, pure Vulkan, zero ROCm/CUDA. RDNA2 doesn't have the 780M's cooperative-matrix toys, so this is shader-level porting, WMMA gating, and fallbacks — the upstream 780M benchmark numbers are theirs, mine are still being chased.
+* **[shifter-680m](https://github.com/milkboyinchina/shifter-680m)** *(experimental, my fork of [busterwood/shifter-780m](https://github.com/busterwood/shifter-780m))*
+  Trying to run 35B class MoE models (Qwen3.6-35B-A3B) fast on an AMD APU with a Radeon 680M, pure Vulkan, no ROCm or CUDA. RDNA2 doesn't have the cooperative matrix goodies the 780M has, so most of this is shader porting, WMMA gating, and fallbacks. The big benchmark numbers on the upstream repo are theirs, by the way. Mine are still a work in progress.
 
 ---
 
