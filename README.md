@@ -21,7 +21,7 @@ I believe most modern software is absurdly overengineered. If an application nee
 * **[Milkys-Sound-Booster-EQ](https://github.com/milkboyinchina/Milkys-Sound-Booster-EQ)**  
   A native Android audio app in Kotlin (on [Google Play](https://play.google.com/store/apps/details?id=com.milkys.soundbooster)): amplify system audio up to 200%, a 5-band graphic equalizer with presets, floating quick-control bubble and Quick Settings tile, safety-capped so you don't blow your speakers. 13 locales, because stock phone audio isn't loud enough in any language.
 
-* **[shifter-680m](https://github.com/milkboyinchina/shifter-680m)** *(my fork of [busterwood/shifter-780m](https://github.com/busterwood/shifter-780m), with a port for the Radeon 680M)*
+* **[shifter-680m](https://github.com/milkboyinchina/shifter-680m)** *(my fork of [busterwood/shifter-780m](https://github.com/busterwood/shifter-780m); the Radeon 680M port is [merged upstream](https://github.com/busterwood/shifter-780m/pull/29))*
   Got Shifter running on a Radeon 680M iGPU (RDNA2). This chip has no WMMA cooperative matrix stuff, so I wrote Wave32 fallback shaders for the prefill path, attention, EXL3 GEMM, and the vision path. It runs Qwen4-35B-A3B (EXL3 3.17bpw) with MTP speculative decoding and vision, up to 131K context on a 32GB machine. My last bench: roughly 520 tok/s prefill on a 3.5K prompt (llama.cpp Vulkan manages 142 on the same box) and 34 tok/s decode with MTP K=4. Setup guide is `docs/shifter-680m-user-guide.md`.
 
 * **[grav-ai-chatbot](https://github.com/milkboyinchina/grav-ai-chatbot)**  
